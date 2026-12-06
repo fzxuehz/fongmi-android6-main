@@ -2,6 +2,7 @@
   "updated": "2026-11-22",
   "note": "精简版：只保留当前网络实测可达的源。GitHub Pages系需Pages IP可达。",
   "sources": [
+    { "name": "薛家直连", "id": "xuejia_direct", "url": "https://fzxuehz.github.io/fongmi-android6-main/xuejia-direct.json", "desc": "自建·免VPN·全部国内可直达站点", "zone": "both" },
     { "name": "真心", "id": "zhenxin", "url": "https://www.252035.xyz/z/FongMi.json", "desc": "国内服务器·推荐首选", "zone": "both" },
     { "name": "俊佬", "id": "junlao", "url": "http://home.jundie.top:81/top98.json", "desc": "国内服务器", "zone": "both" },
     { "name": "dxawi", "id": "dxawi", "url": "https://dxawi.github.io/0/0.json", "desc": "GitHub Pages·较稳定", "zone": "both" },
